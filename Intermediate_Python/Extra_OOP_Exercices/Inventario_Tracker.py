@@ -31,7 +31,7 @@ class Inventory:
 
     def show_inventory(self):
         print()
-        print("\n-------------- INVENTORY --------------")
+        print("\n-------------- INVENTORY ---------------")
         total_value = 0
         for products in self.products_list:
             print(
@@ -40,7 +40,7 @@ class Inventory:
                 f"Product Quantity: {products.quantity}\n"
             )
             total_value = (products.price * products.quantity) + total_value
-            print("-------------------------------------")
+            print("--------------------------------------")
         print()
         print(f"The current inventory value is: ${total_value:.2f}")   
 

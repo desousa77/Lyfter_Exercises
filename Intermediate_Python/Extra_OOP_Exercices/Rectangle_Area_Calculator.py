@@ -21,7 +21,7 @@ def validate_value(number):
         except ValueError:
             number = input("Invalid Input, Please enter a number: ")
 
-print("----------------------------------------------------------------------")
+print("---------------------------------------------------------------------")
 print()
 
 width = validate_value(input("Please enter the rectangle's width: "))

@@ -15,8 +15,8 @@ class Cat(Animal):
     def speak(self):
         return "Miau Miau..!!"
 
-dog = Dog("Max")
-cat = Cat("Kitty")
+dog = Dog("Max.!!")
+cat = Cat("Kitty.!!")
 print()
 print(f"{dog.name}: {dog.speak()}")
 print(f"{cat.name}: {cat.speak()}")
