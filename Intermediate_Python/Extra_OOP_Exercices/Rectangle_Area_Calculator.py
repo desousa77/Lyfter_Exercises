@@ -2,8 +2,8 @@ class Rectangle:
 
     def __init__(self, width, height):
         
-        self.width = width
-        self.height = height
+        self.width = validate_value(width)
+        self.height = validate_value(height)
 
     def get_area(self):
         return self.width * self.height

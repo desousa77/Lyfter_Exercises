@@ -27,22 +27,25 @@ class Inventory:
                     return
                 else:
                     print("Please enter valid input (y/n).")
-
+    
+    def calculate_inventory_value(self):
+        total_value = 0
+        for product in self.products_list:
+            total_value = (product.price * product.quantity) + total_value
+        return total_value    
 
     def show_inventory(self):
         print()
         print("\n-------------- INVENTORY ---------------")
-        total_value = 0
         for products in self.products_list:
             print(
                 f"Product Name: {products.name} \n"
                 f"Product Price: ${products.price:.2f}\n"
                 f"Product Quantity: {products.quantity}\n"
             )
-            total_value = (products.price * products.quantity) + total_value
             print("--------------------------------------")
         print()
-        print(f"The current inventory value is: ${total_value:.2f}")   
+        print(f"The current inventory value is: ${self.calculate_inventory_value():.2f}")   
 
 
 def validate_number(number):
