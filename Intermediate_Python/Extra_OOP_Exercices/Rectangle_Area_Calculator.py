@@ -9,23 +9,11 @@ class Rectangle:
             self.width = width
             self.height = height
 
-        
-
     def get_area(self):
         return self.width * self.height
 
     def get_perimeter(self):
         return 2 * (self.width + self.height)    
-
-def validate_value(number):
-    while True:
-        try:
-            value = float(number)
-            if value > 0:
-                return value
-            number = input("Please enter a positive number: ")
-        except ValueError:
-            number = input("Invalid Input, Please enter a number: ")
 
 print("---------------------------------------------------------------------")
 print()
